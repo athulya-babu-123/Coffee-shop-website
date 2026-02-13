@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= pageTitle %></title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <main class="container">
+      <nav class="top-nav">
+        <a href="/">Home</a>
+        <a href="/menu">Menu</a>
+        <a href="/about">About</a>
+      </nav>
+
+      <header class="page-header">
+        <p class="eyebrow">Payment</p>
+        <h1>Secure checkout, crafted for comfort.</h1>
+        <p class="lead">Review your order and choose your preferred payment method.</p>
+      </header>
+
+      <section class="section payment-hero">
+        <div class="payment-hero-copy">
+          <h2>Order Summary</h2>
+          <p>Everything is freshly prepared as soon as your payment is confirmed.</p>
+          <ul class="summary-list" id="payment-summary">
+            <li class="cart-empty">Your cart is empty.</li>
+          </ul>
+          <div class="payment-total">
+            <span>Total</span>
+            <strong id="payment-total">₹0.00</strong>
+          </div>
+          <button class="btn primary" id="pay-now">Pay Now</button>
+        </div>
+        <div class="payment-hero-image">
+          <img src="/images/payment.jpg.jpg" alt="Payment" />
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="payment-grid">
+          <div class="payment-card">
+            <h3>Card Payment</h3>
+            <p>Visa, MasterCard, and Rupay accepted.</p>
+            <div class="payment-note">Secure encryption at every step.</div>
+          </div>
+          <div class="payment-card">
+            <h3>UPI</h3>
+            <p>Pay instantly with your preferred UPI app.</p>
+            <div class="payment-note">UPI ID will be shared on confirmation.</div>
+          </div>
+          <div class="payment-card">
+            <h3>Wallets</h3>
+            <p>Google Pay, PhonePe, Paytm supported.</p>
+            <div class="payment-note">Select your wallet at payment.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/payment.js" defer></script>
+</body>
+</html>

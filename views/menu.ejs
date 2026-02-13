@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= pageTitle %></title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <main class="container">
+      <nav class="top-nav">
+        <a href="/">Home</a>
+        <a href="/menu">Menu</a>
+        <a href="/about">About</a>
+      </nav>
+
+      <header class="page-header">
+        <p class="eyebrow">Our Menu</p>
+        <h1>Crafted daily, poured with care.</h1>
+        <p class="lead">Signature coffees and satisfying snacks, prepared fresh and priced fairly.</p>
+      </header>
+
+      <% const coffeeItems = items.filter((item) => item.category === "coffee"); %>
+      <% const snackItems = items.filter((item) => item.category === "snack"); %>
+
+      <section class="section">
+        <h2>Coffee</h2>
+        <ul class="menu-list">
+          <% coffeeItems.forEach((item) => { %>
+            <li class="menu-item" data-name="<%= item.name %>" data-price="<%= item.price %>" data-image="<%= item.image %>">
+              <div class="menu-thumb">
+                <img src="<%= item.image %>" alt="<%= item.name %>" loading="lazy" />
+              </div>
+              <div class="menu-info">
+                <strong><%= item.name %></strong>
+                <p><%= item.description %></p>
+              </div>
+              <div class="menu-price">₹<%= item.price %></div>
+              <div class="menu-actions">
+                <div class="qty-control">
+                  <button class="qty-btn" data-action="decrease" aria-label="Decrease quantity">-</button>
+                  <span class="qty-value" data-role="qty">0</span>
+                  <button class="qty-btn" data-action="increase" aria-label="Increase quantity">+</button>
+                </div>
+                <button class="btn small add-btn" data-action="add">Add Item</button>
+              </div>
+            </li>
+          <% }) %>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Snacks</h2>
+        <ul class="menu-list">
+          <% snackItems.forEach((item) => { %>
+            <li class="menu-item" data-name="<%= item.name %>" data-price="<%= item.price %>" data-image="<%= item.image %>">
+              <div class="menu-thumb">
+                <img src="<%= item.image %>" alt="<%= item.name %>" loading="lazy" />
+              </div>
+              <div class="menu-info">
+                <strong><%= item.name %></strong>
+                <p><%= item.description %></p>
+              </div>
+              <div class="menu-price">₹<%= item.price %></div>
+              <div class="menu-actions">
+                <div class="qty-control">
+                  <button class="qty-btn" data-action="decrease" aria-label="Decrease quantity">-</button>
+                  <span class="qty-value" data-role="qty">0</span>
+                  <button class="qty-btn" data-action="increase" aria-label="Increase quantity">+</button>
+                </div>
+                <button class="btn small add-btn" data-action="add">Add Item</button>
+              </div>
+            </li>
+          <% }) %>
+        </ul>
+      </section>
+
+      <section class="section cart" aria-live="polite">
+        <div class="cart-header">
+          <div>
+            <p class="eyebrow">Your Order</p>
+            <h2>Cart</h2>
+          </div>
+          <div class="cart-total">
+            <span>Total</span>
+            <strong id="cart-total">₹0.00</strong>
+          </div>
+        </div>
+        <ul class="cart-list" id="cart-list">
+          <li class="cart-empty">Your cart is empty.</li>
+        </ul>
+        <div class="cart-actions">
+          <button class="btn primary" id="checkout-btn">Checkout</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/cart.js" defer></script>
+</body>
+</html>

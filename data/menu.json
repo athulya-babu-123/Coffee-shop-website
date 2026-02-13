@@ -1,0 +1,170 @@
+[
+  {
+    "category": "coffee",
+    "name": "Espresso",
+    "description": "Strong and rich single-shot coffee.",
+    "price": "271.00",
+    "image": "/images/espresso.jpg.jpg"
+  },
+  {
+    "category": "coffee",
+    "name": "Cappuccino",
+    "description": "Espresso with steamed milk and foam.",
+    "price": "351.00",
+    "image": "/images/cappuccino.jpg.jpg"
+  },
+  {
+    "category": "coffee",
+    "name": "Cold Brew",
+    "description": "Slow-steeped coffee served over ice.",
+    "price": "410.00",
+    "image": "/images/coldbrew.jpg.jpg"
+  },
+  {
+    "category": "coffee",
+    "name": "Coffee",
+    "description": "Smooth house coffee brewed fresh all day.",
+    "price": "240.00",
+    "image": "/images/Coffee.jpg.png"
+  },
+  {
+    "category": "coffee",
+    "name": "Coffee Refreshed",
+    "description": "A chilled, bright coffee cooler for warm days.",
+    "price": "320.00",
+    "image": "/images/Coffee Refreshed.jpg.png"
+  },
+  {
+    "category": "coffee",
+    "name": "Coffee Lemonaide",
+    "description": "Citrusy lemonade-style coffee with a crisp finish.",
+    "price": "335.00",
+    "image": "/images/Coffee Lemonaide.png"
+  },
+  {
+    "category": "coffee",
+    "name": "Classic Espresso",
+    "description": "Classic concentrated espresso with deep aroma.",
+    "price": "275.00",
+    "image": "/images/Classic Espresso.jpg.jpg"
+  },
+  {
+    "category": "coffee",
+    "name": "Caramelized Iced Coffee",
+    "description": "Iced coffee with rich caramelized sweetness.",
+    "price": "360.00",
+    "image": "/images/Caramelized Iced Coffee.png"
+  },
+  {
+    "category": "coffee",
+    "name": "Layered Coffee",
+    "description": "Visually layered coffee with balanced milk notes.",
+    "price": "345.00",
+    "image": "/images/Layered Coffee.jpg.png"
+  },
+  {
+    "category": "coffee",
+    "name": "Floral Coffee",
+    "description": "Light floral aroma with smooth coffee body.",
+    "price": "355.00",
+    "image": "/images/Floral Coffee.jpg.png"
+  },
+  {
+    "category": "coffee",
+    "name": "Mint Iced Coffee",
+    "description": "Refreshing iced coffee infused with cool mint.",
+    "price": "350.00",
+    "image": "/images/Mint Iced Coffee.jpg.png"
+  },
+  {
+    "category": "coffee",
+    "name": "Mint Coffee",
+    "description": "Hot coffee with a subtle mint twist.",
+    "price": "330.00",
+    "image": "/images/Mint Coffee.png"
+  },
+  {
+    "category": "snack",
+    "name": "Blueberry Muffin",
+    "description": "Freshly baked muffin with real blueberries.",
+    "price": "189.00",
+    "image": "/images/coffee-beans-bg.jpg.jpg"
+  },
+  {
+    "category": "snack",
+    "name": "Beef Burger",
+    "description": "Juicy beef patty burger with fresh toppings.",
+    "price": "329.00",
+    "image": "/images/Beef Burger.jpg.png"
+  },
+  {
+    "category": "snack",
+    "name": "Cheesy Beef Decker",
+    "description": "Double-layer beef burger loaded with cheese.",
+    "price": "379.00",
+    "image": "/images/Cheesy Beef Decker.jpg.png"
+  },
+  {
+    "category": "snack",
+    "name": "Chicken Burger with Fries",
+    "description": "Crispy chicken burger served with fries.",
+    "price": "339.00",
+    "image": "/images/Chicken Burger with Fries.png"
+  },
+  {
+    "category": "snack",
+    "name": "Chicken Burger",
+    "description": "Classic chicken burger with soft bun.",
+    "price": "279.00",
+    "image": "/images/Chicken Burger.jpg.png"
+  },
+  {
+    "category": "snack",
+    "name": "Chicken Shavarma Roll",
+    "description": "Tender chicken shawarma wrapped in fresh flatbread.",
+    "price": "249.00",
+    "image": "/images/Chicken Shavarma Roll.jpg.png"
+  },
+  {
+    "category": "snack",
+    "name": "Classic French Fries",
+    "description": "Golden crispy fries with light seasoning.",
+    "price": "159.00",
+    "image": "/images/Classic French Fries.jpg.png"
+  },
+  {
+    "category": "snack",
+    "name": "Loaded Fries",
+    "description": "Fries topped with sauces and savory bits.",
+    "price": "219.00",
+    "image": "/images/Loaded Fries.jpg.png"
+  },
+  {
+    "category": "snack",
+    "name": "Mexican Shawarma (Rumali)",
+    "description": "Rumali wrap with spicy Mexican-style filling.",
+    "price": "279.00",
+    "image": "/images/Mexican Shawarma (Rumali).jpg.png"
+  },
+  {
+    "category": "snack",
+    "name": "Pav Bhaji",
+    "description": "Spiced mashed veggies served with buttered pav.",
+    "price": "229.00",
+    "image": "/images/Pav Bhaji.jpg.png"
+  },
+  {
+    "category": "snack",
+    "name": "Spicy Paneer Masala Roll",
+    "description": "Paneer masala roll with a spicy kick.",
+    "price": "259.00",
+    "image": "/images/Spicy Paneer Masala Roll.jpg.png"
+  },
+  {
+    "category": "snack",
+    "name": "Stuffed Chicken Shawarma",
+    "description": "Hearty stuffed shawarma with seasoned chicken.",
+    "price": "299.00",
+    "image": "/images/Stuffed Chicken Shawarma.jpg.png"
+  }
+]

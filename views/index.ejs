@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= pageTitle %></title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <main class="container">
+      <header class="hero">
+        <div>
+          <nav class="top-nav">
+            <a href="/">Home</a>
+            <a href="/menu">Menu</a>
+            <a href="/about">About</a>
+          </nav>
+          <p class="eyebrow">Neighborhood Coffee</p>
+          <h1>Slow-brewed comfort in every cup.</h1>
+          <p class="lead">Freshly roasted beans, handcrafted pastries, and a warm place to linger. Brew Haven is your everyday escape.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="/menu">View Menu</a>
+            <a class="btn ghost" href="#contact">Contact Us</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="/images/espresso.jpg.jpg" alt="Fresh espresso" />
+        </div>
+      </header>
+
+      <% if (success) { %>
+        <section class="card success-card">
+          <h2>Thank you!</h2>
+          <p>Your message has been received. We will get back to you soon.</p>
+        </section>
+      <% } %>
+      <% if (orderSuccess) { %>
+        <section class="card success-card">
+          <h2>Order confirmed!</h2>
+          <p>Your payment was completed and your order is now being prepared.</p>
+        </section>
+      <% } %>
+
+      <section class="section">
+        <div class="card-strip">
+          <div class="info-card">
+            <h3>Today's Special</h3>
+            <p><%= todaySpecial %></p>
+          </div>
+          <div class="info-card">
+            <h3>Opening Hours</h3>
+            <p><%= openHours %></p>
+          </div>
+          <div class="info-card">
+            <h3>Community First</h3>
+            <p>Local roasts, seasonal blends, and a space designed to slow things down.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section split">
+        <div>
+          <p class="eyebrow">Our Story</p>
+          <h2>From bean to cup, with intention.</h2>
+          <p class="lead">We source responsibly, roast in small batches, and pour every drink with care. Swing by for a quick pick-me-up or stay a while.</p>
+        </div>
+        <div>
+          <img src="/images/coffee-beans-bg.jpg.jpg" alt="Coffee beans" />
+        </div>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact Us</h2>
+        <form action="/contact" method="post" class="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
